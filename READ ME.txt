@@ -1,0 +1,8 @@
+GYRE
+
+1. Double-click "Play GYRE.html". If it does not open in Safari, right-click it, choose Open With, then Safari.
+2. Press Enter to play.
+3. Steer by holding the arrow keys, or click once and roll your finger on the trackpad. Two-finger swipes work too.
+
+If swiping up does not roll the marble up, press F.
+P pauses. M turns sound off. Esc frees the pointer.
